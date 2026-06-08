@@ -1,0 +1,22 @@
+included:
+  - Cue
+  - CueTests
+  - Packages/CueCore/Sources
+  - Packages/CueCore/Tests
+
+disabled_rules:
+  - todo
+
+opt_in_rules:
+  - empty_count
+  - explicit_init
+  - first_where
+  - redundant_nil_coalescing
+
+type_body_length:
+  warning: 300
+  error: 500
+
+file_length:
+  warning: 500
+  error: 800

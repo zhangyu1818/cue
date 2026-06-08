@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+DerivedData/
+*.swiftpm/
+*.xcuserstate
+xcuserdata/
+
+# Sparkle EdDSA signing key (private) — never commit; keep a secure backup
+.secrets/
